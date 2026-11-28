@@ -315,6 +315,8 @@ td.r{font-family:var(--display);font-stretch:125%;font-weight:900;font-size:22px
 .reel-card{background:var(--card);border:1.5px solid var(--line);border-radius:16px;overflow:hidden;min-width:0;display:flex;flex-direction:column}
 .vid{padding:12px 12px 0;display:grid;justify-items:center}
 .vid video{width:100%;max-width:320px;aspect-ratio:9/16;border-radius:14px;background:#0B0B0F;display:block;object-fit:cover}
+.vid video:fullscreen{object-fit:contain;max-width:none;width:100%;height:100%;aspect-ratio:auto;border-radius:0;background:#000}
+.vid video:-webkit-full-screen{object-fit:contain;max-width:none;width:100%;height:100%;aspect-ratio:auto;border-radius:0;background:#000}
 .reel-card .meta{gap:10px}
 .card-top .rt{display:inline-flex;align-items:center;gap:6px}.card-top .snd{width:16px;height:16px;flex:none}
 .hookline{font:800 17px/1.25 var(--display);font-stretch:112%;text-transform:uppercase}
